@@ -1,0 +1,44 @@
+.app {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 16px;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+
+.app-header {
+  text-align: center;
+  color: white;
+}
+
+.app-header h1 {
+  font-size: 32px;
+  line-height: 32px;
+  font-weight: 700;
+  margin: 0px;
+}
+
+.app-header p {
+  margin: 0;
+  font-size: 16px;
+}
+
+.app-main {
+  display: flex;
+  flex-direction: column;
+}
+
+@media (max-width: 600px) {
+  .app-header h1 {
+    font-size: 24px;
+  }
+
+  .app-header p {
+    font-size: 14px;
+  }
+}
